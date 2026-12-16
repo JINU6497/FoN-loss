@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+outputs/
+datasets/*
+!datasets/README.md
+TS-TCC/data/
+**/training/
+**/results/
+**/experiments_logs/
+softclt_cache/
+*.npy
+*.pt
+*.pth
+.venv/

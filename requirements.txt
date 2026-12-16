@@ -1,0 +1,14 @@
+# PyTorch is installed separately (see README). Tested with torch==2.5.1 (CUDA 12.1) and Python 3.12.
+numpy==1.26.4
+scipy==1.14.1
+pandas==2.2.3
+scikit-learn==1.8.0
+statsmodels==0.14.5
+Bottleneck==1.4.2
+tqdm==4.67.1
+einops==0.8.0
+matplotlib==3.9.3
+tslearn==0.10.0
+sktime==0.33.1
+numba==0.61.2
+joblib==1.4.2
