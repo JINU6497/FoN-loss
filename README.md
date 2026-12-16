@@ -231,6 +231,7 @@ and the SoftCLT losses follow [SoftCLT](https://github.com/seunghan96/softclt).
 Each backbone directory keeps the license of its original repository. Please also cite the original papers when
 you use the corresponding backbone.
 
+<!--
 ## Citation
 
 ```bibtex
@@ -242,3 +243,4 @@ you use the corresponding backbone.
   year    = {2026}
 }
 ```
+-->
